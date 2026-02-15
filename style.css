@@ -1,0 +1,51 @@
+/* Custom Global Styles */
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    background: #050505; 
+    color: #fff; 
+    scroll-behavior: smooth; 
+}
+
+/* Glassmorphism Header */
+.glass-header { 
+    background: rgba(5, 5, 5, 0.8); 
+    backdrop-filter: blur(15px); 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05); 
+}
+
+/* Hero Section Gradient */
+.hero-gradient { 
+    background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.1) 0%, transparent 50%); 
+}
+
+/* Portfolio Cards */
+.card-hover { 
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1); 
+    background: #0f0f0f; 
+    border: 1px solid rgba(255, 255, 255, 0.05); 
+}
+
+.card-hover:hover { 
+    transform: translateY(-10px); 
+    background: #151515; 
+    border-color: rgba(59, 130, 246, 0.4); 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); 
+}
+
+/* Project Images Filter */
+.project-img { 
+    filter: grayscale(100%); 
+    transition: all 0.5s; 
+}
+
+.card-hover:hover .project-img { 
+    filter: grayscale(0%); 
+    transform: scale(1.05); 
+}
+
+/* Header dynamic class for JS */
+header.scrolled {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
